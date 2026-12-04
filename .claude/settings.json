@@ -1,0 +1,19 @@
+{
+  "permissions": {
+    "deny": [
+      "Bash(git push:*)",
+      "Bash(git --no-pager push:*)",
+      "Bash(git -P push:*)",
+      "Bash(git --paginate push:*)",
+      "Bash(git -p push:*)",
+      "Bash(git --no-optional-locks push:*)",
+      "Bash(git --no-replace-objects push:*)",
+      "Bash(git --literal-pathspecs push:*)",
+      "Bash(git --glob-pathspecs push:*)",
+      "Bash(git --noglob-pathspecs push:*)",
+      "Bash(git --icase-pathspecs push:*)",
+      "Bash(git -C . push:*)",
+      "Bash(git -C /home/dev/work/textkit push:*)"
+    ]
+  }
+}
